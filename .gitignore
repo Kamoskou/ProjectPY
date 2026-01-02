@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Django
+db.sqlite3
+*.log
+
+# Virtualenv
+venv/
+.env
+
+# Docker
+postgres_data/
+*.pid
+
+# IDE
+.vscode/
+.idea/
